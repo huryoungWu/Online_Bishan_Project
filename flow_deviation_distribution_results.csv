@@ -1,0 +1,15 @@
+﻿Interval,Type,Count,Percentage
+<50,Absolute,146558,99.6
+50-100,Absolute,290,0.2
+100-150,Absolute,118,0.08
+150-200,Absolute,74,0.05
+200-250,Absolute,52,0.04
+250-300,Absolute,24,0.02
+>300,Absolute,24,0.02
+<5%,Ratio,146686,99.69
+5-10%,Ratio,306,0.21
+10-15%,Ratio,114,0.08
+15-20%,Ratio,18,0.01
+20-25%,Ratio,12,0.01
+25-30%,Ratio,4,0.0
+>30%,Ratio,0,0.0
